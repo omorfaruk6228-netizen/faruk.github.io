@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Omor Faruk – Daily Life</title>
+<style>
+  :root{
+    --accent:#ff6347;
+    --bg:#f9f9f9;
+    --card:#ffffff;
+    --muted:#555;
+    font-family: 'Arial', sans-serif;
+  }
+  body{margin:0; background:var(--bg); color:#111; line-height:1.6;}
+  .container{max-width:900px; margin:0 auto; padding:20px;}
+  header{display:flex; justify-content:space-between; align-items:center; padding:10px 0;}
+  .brand{font-weight:700; color:var(--accent); font-size:22px;}
+  nav a{margin-left:15px; text-decoration:none; color:var(--muted); font-weight:600;}
+  section{margin-top:40px;}
+  h2{margin-bottom:12px; color:var(--accent);}
+  .card{background:var(--card); padding:20px; border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,0.05); margin-bottom:20px;}
+  .post-date{font-size:14px; color:var(--muted);}
+  .grid{display:grid; gap:16px; grid-template-columns:repeat(auto-fit, minmax(240px,1fr));}
+  footer{text-align:center; color:var(--muted); font-size:14px; margin-top:40px;}
+  input, textarea{width:100%; padding:10px; border-radius:6px; border:1px solid #ddd; margin-top:6px;}
+  button{padding:10px 14px; border:none; border-radius:6px; background:var(--accent); color:#fff; font-weight:700; cursor:pointer; margin-top:10px;}
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="brand">Omor Faruk</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#posts">Daily Posts</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <div class="card">
+      <h2>Welcome!</h2>
+      <p>এই ওয়েবসাইটে আমি আমার দৈনন্দিন জীবন, ছোট গল্প, ছবি এবং অভিজ্ঞতা শেয়ার করি। আশা করি তুমি উপভোগ করবে!</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="card">
+      <h2>About Me</h2>
+      <p>আমি Omor Faruk, Bogura থেকে। আমি HSC ২০২৬ Arts student এবং দৈনন্দিন জীবনের ছোট গল্প ও অভিজ্ঞতা শেয়ার করতে ভালোবাসি।</p>
+    </div>
+  </section>
+
+  <section id="posts">
+    <h2>Daily Posts</h2>
+    <div class="card">
+      <p class="post-date">05 Nov 2025</p>
+      <p>আজ আমি নতুন একটি ওয়েবসাইট বানানোর চেষ্টা করলাম। শেখার মজা সত্যিই আলাদা!</p>
+    </div>
+    <div class="card">
+      <p class="post-date">04 Nov 2025</p>
+      <p>আজ বন্ধুদের সাথে পার্কে গেলাম এবং অনেক ছবি তুললাম।</p>
+    </div>
+    <div class="card">
+      <p class="post-date">03 Nov 2025</p>
+      <p>আজ সকালে বই পড়ার সময় অনেক নতুন আইডিয়া পেলাম।</p>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="grid">
+      <div class="card"><img src="https://via.placeholder.com/300x200" alt="image1" style="width:100%; border-radius:8px;"></div>
+      <div class="card"><img src="https://via.placeholder.com/300x200" alt="image2" style="width:100%; border-radius:8px;"></div>
+      <div class="card"><img src="https://via.placeholder.com/300x200" alt="image3" style="width:100%; border-radius:8px;"></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+      <form action="https://formspree.io/f/your-form-id" method="POST">
+        <label for="name">Name</label>
+        <input id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit">Send</button>
+      </form>
+      <p style="margin-top:10px; color:var(--muted); font-size:14px;">Note: Form action পরিবর্তন করে Formspree বা অন্য provider ব্যবহার করতে হবে।</p>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Omor Faruk – Daily Life
+  </footer>
+</div>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
